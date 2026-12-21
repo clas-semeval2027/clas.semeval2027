@@ -42,10 +42,11 @@ We welcome researchers and teams interested in participating in the CLaS Shared 
 </div>
 <div style="height: 16px;"></div>
 
-Registration is now available through our website. System submissions will open on January 10, 2027, at the beginning of the evaluation period. Detailed submission instructions will be published closer to that date.
+Registration is now available through our website. System submissions will open on January 10, 2027, at the beginning of the evaluation period. See the [submission instructions]({{ '/submit/' | relative_url }}) for how to prepare your code.
 
 ### Resources
 
 - **[Task description]({{ '/task/' | relative_url }}):** Tracks, models, permitted methods, and evaluation.
+- **[Submission]({{ '/submit/' | relative_url }}):** How to submit your system, with a checklist.
 - **[Important dates]({{ '/dates/' | relative_url }}):** Evaluation and publication timeline.
 - **[GitHub repository](https://github.com/d-gurgurov/CLaS-SemEval-2027):** Code for obtaining training and validation data, running baseline generations, and evaluating results.

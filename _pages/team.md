@@ -3,7 +3,7 @@ layout: page
 title: contact
 permalink: /contact/
 nav: true
-nav_order: 2
+nav_order: 6
 ---
 
 Please send all inquiries to our shared email address: **clas.semeval2027@gmail.com**

@@ -91,9 +91,9 @@ The final score is the harmonic mean of the three. Optimizing for language compl
 
 The final evaluation will use **100 previously unseen questions per language** in the evaluation suite. Test questions will not be provided to participants in advance.
 
-The organizers will run submitted systems on their own hardware, using A100 and H100 GPUs. Participants will submit their code and dependency requirements through a form on the shared task website. Further details about the submission format and requirements will be announced closer to the evaluation period.
+The organizers will run submitted systems on their own hardware, using A100 and H100 GPUs. Participants submit their code through a form on the shared task website. See the [submission page]({{ '/submit/' | relative_url }}) for the required format and generation settings.
 
-During the evaluation period (**January 10-31, 2027**), each team will be allowed two test submissions per track and one final submission per track. The final submission will be used for the official rankings.
+During the evaluation period (**January 10-31, 2027**), each team can make up to two preliminary submissions per track by **January 24** and one final submission per track by **January 31**. The final submission will be used for the official rankings.
 
 ### Evaluation resources
 
@@ -109,9 +109,9 @@ A prompt-based language-steering baseline is provided for reference and comparis
 
 Teams interested in participating in the CLaS Shared Task can [register here](/register/).
 
-System submissions will open on **January 10, 2027**, and the evaluation period will run until **January 31, 2027**. Each team will be allowed two test submissions per track and one final submission per track. The final submission will be used for the official rankings.
+System submissions will open on **January 10, 2027**. Preliminary submissions are due by **January 24, 2027**, and final submissions by **January 31, 2027**. The final submission will be used for the official rankings.
 
-Participants will submit their code and dependency requirements through a form on the shared task website. The submission form and detailed instructions will be made available closer to the evaluation period.
+Full instructions and a checklist are on the [submission page]({{ '/submit/' | relative_url }}).
 
 <div class="task-buttons" style="margin: 0;">
   <a href="{{ '/register/' | relative_url }}" class="btn btn--primary">Register your team</a>

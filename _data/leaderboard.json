@@ -1,0 +1,635 @@
+{
+  "demo": true,
+  "phase": "preliminary",
+  "updated": "December 15, 2026",
+  "entries": [
+    {
+      "team": "Demo Team B",
+      "method": "Language neurons",
+      "reference": false,
+      "track": "bonus",
+      "target": null,
+      "model": "Llama-3.1-8B-Instruct",
+      "submission": "1",
+      "n_pairs": 100,
+      "score": 0.6766668383155409,
+      "lfs": 0.7792996735994263,
+      "rr": 0.5979213158868001,
+      "fmt": {
+        "score": "0.677",
+        "lfs": "0.779",
+        "rr": "0.598"
+      }
+    },
+    {
+      "team": "Demo Team A",
+      "method": "DiffMean + per-layer schedule",
+      "reference": false,
+      "track": "bonus",
+      "target": null,
+      "model": "Llama-3.1-8B-Instruct",
+      "submission": "2",
+      "n_pairs": 100,
+      "score": 0.6447118325361766,
+      "lfs": 0.5213087722746984,
+      "rr": 0.8446572234158796,
+      "fmt": {
+        "score": "0.645",
+        "lfs": "0.521",
+        "rr": "0.845"
+      }
+    },
+    {
+      "team": "Prompting baseline",
+      "method": "\"Respond in X.\" instruction",
+      "reference": true,
+      "track": "bonus",
+      "target": null,
+      "model": "Llama-3.1-8B-Instruct",
+      "submission": "1",
+      "n_pairs": 100,
+      "score": 0.6368052279749358,
+      "lfs": 0.8735172404043916,
+      "rr": 0.5010319661420443,
+      "fmt": {
+        "score": "0.637",
+        "lfs": "0.874",
+        "rr": "0.501"
+      }
+    },
+    {
+      "team": "Demo Team B",
+      "method": "Language neurons",
+      "reference": false,
+      "track": "bonus",
+      "target": null,
+      "model": "tiny-aya-global",
+      "submission": "1",
+      "n_pairs": 100,
+      "score": 0.8909063220593197,
+      "lfs": 0.8912350808829388,
+      "rr": 0.8905778056913931,
+      "fmt": {
+        "score": "0.891",
+        "lfs": "0.891",
+        "rr": "0.891"
+      }
+    },
+    {
+      "team": "Demo Team A",
+      "method": "DiffMean + per-layer schedule",
+      "reference": false,
+      "track": "bonus",
+      "target": null,
+      "model": "tiny-aya-global",
+      "submission": "1",
+      "n_pairs": 100,
+      "score": 0.7303706093641804,
+      "lfs": 0.6189425870361032,
+      "rr": 0.8907280813016084,
+      "fmt": {
+        "score": "0.730",
+        "lfs": "0.619",
+        "rr": "0.891"
+      }
+    },
+    {
+      "team": "Prompting baseline",
+      "method": "\"Respond in X.\" instruction",
+      "reference": true,
+      "track": "bonus",
+      "target": null,
+      "model": "tiny-aya-global",
+      "submission": "1",
+      "n_pairs": 100,
+      "score": 0.6573562561590858,
+      "lfs": 0.6086289164737871,
+      "rr": 0.7145649208887803,
+      "fmt": {
+        "score": "0.657",
+        "lfs": "0.609",
+        "rr": "0.715"
+      }
+    },
+    {
+      "team": "Demo Team B",
+      "method": "Language neurons",
+      "reference": false,
+      "track": "t1",
+      "target": null,
+      "model": "Llama-3.1-8B-Instruct",
+      "submission": "2",
+      "n_pairs": 90,
+      "score": 0.7690777156284685,
+      "lfs": 0.62509407964278,
+      "or": 0.912454967814307,
+      "lq": 0.8298256274649665,
+      "fmt": {
+        "score": "0.769",
+        "lfs": "0.625",
+        "or": "0.912",
+        "lq": "0.830"
+      }
+    },
+    {
+      "team": "Prompting baseline",
+      "method": "\"Respond in X.\" instruction",
+      "reference": true,
+      "track": "t1",
+      "target": null,
+      "model": "Llama-3.1-8B-Instruct",
+      "submission": "1",
+      "n_pairs": 90,
+      "score": 0.749300621518403,
+      "lfs": 0.5658384796150766,
+      "or": 0.915242531099244,
+      "lq": 0.8742495632985409,
+      "fmt": {
+        "score": "0.749",
+        "lfs": "0.566",
+        "or": "0.915",
+        "lq": "0.874"
+      }
+    },
+    {
+      "team": "Demo Team C",
+      "method": "SAE features",
+      "reference": false,
+      "track": "t1",
+      "target": null,
+      "model": "Llama-3.1-8B-Instruct",
+      "submission": "2",
+      "n_pairs": 90,
+      "score": 0.7229075951730081,
+      "lfs": 0.8323061396857043,
+      "or": 0.7669040601536632,
+      "lq": 0.6080938765311115,
+      "fmt": {
+        "score": "0.723",
+        "lfs": "0.832",
+        "or": "0.767",
+        "lq": "0.608"
+      }
+    },
+    {
+      "team": "Demo Team A",
+      "method": "DiffMean + per-layer schedule",
+      "reference": false,
+      "track": "t1",
+      "target": null,
+      "model": "Llama-3.1-8B-Instruct",
+      "submission": "2",
+      "n_pairs": 90,
+      "score": 0.7151796731789075,
+      "lfs": 0.5847736267737349,
+      "or": 0.768911393080195,
+      "lq": 0.8444899734121594,
+      "fmt": {
+        "score": "0.715",
+        "lfs": "0.585",
+        "or": "0.769",
+        "lq": "0.844"
+      }
+    },
+    {
+      "team": "Demo Team C",
+      "method": "SAE features",
+      "reference": false,
+      "track": "t1",
+      "target": null,
+      "model": "tiny-aya-global",
+      "submission": "2",
+      "n_pairs": 90,
+      "score": 0.8638903121854642,
+      "lfs": 0.9780413137307629,
+      "or": 0.890927320276014,
+      "lq": 0.7531337633052025,
+      "fmt": {
+        "score": "0.864",
+        "lfs": "0.978",
+        "or": "0.891",
+        "lq": "0.753"
+      }
+    },
+    {
+      "team": "Demo Team A",
+      "method": "DiffMean + per-layer schedule",
+      "reference": false,
+      "track": "t1",
+      "target": null,
+      "model": "tiny-aya-global",
+      "submission": "1",
+      "n_pairs": 90,
+      "score": 0.8250269800383332,
+      "lfs": 0.848483967150687,
+      "or": 0.9588558875317352,
+      "lq": 0.7068324299810934,
+      "fmt": {
+        "score": "0.825",
+        "lfs": "0.848",
+        "or": "0.959",
+        "lq": "0.707"
+      }
+    },
+    {
+      "team": "Prompting baseline",
+      "method": "\"Respond in X.\" instruction",
+      "reference": true,
+      "track": "t1",
+      "target": null,
+      "model": "tiny-aya-global",
+      "submission": "1",
+      "n_pairs": 90,
+      "score": 0.7805318202504705,
+      "lfs": 0.8535546158469834,
+      "or": 0.6120934884225218,
+      "lq": 0.9631826408214219,
+      "fmt": {
+        "score": "0.781",
+        "lfs": "0.854",
+        "or": "0.612",
+        "lq": "0.963"
+      }
+    },
+    {
+      "team": "Demo Team B",
+      "method": "Language neurons",
+      "reference": false,
+      "track": "t1",
+      "target": null,
+      "model": "tiny-aya-global",
+      "submission": "2",
+      "n_pairs": 90,
+      "score": 0.7246784857140914,
+      "lfs": 0.6337280740411533,
+      "or": 0.8486790643207838,
+      "lq": 0.7228037987223753,
+      "fmt": {
+        "score": "0.725",
+        "lfs": "0.634",
+        "or": "0.849",
+        "lq": "0.723"
+      }
+    },
+    {
+      "team": "Demo Team B",
+      "method": "Language neurons",
+      "reference": false,
+      "track": "t2",
+      "target": null,
+      "model": "Llama-3.1-8B-Instruct",
+      "submission": "1",
+      "n_pairs": 90,
+      "score": 0.8987531751923457,
+      "lfs": 0.9020380968434861,
+      "or": 0.934227994604744,
+      "lq": 0.8628466717982661,
+      "fmt": {
+        "score": "0.899",
+        "lfs": "0.902",
+        "or": "0.934",
+        "lq": "0.863"
+      }
+    },
+    {
+      "team": "Demo Team A",
+      "method": "DiffMean + per-layer schedule",
+      "reference": false,
+      "track": "t2",
+      "target": null,
+      "model": "Llama-3.1-8B-Instruct",
+      "submission": "2",
+      "n_pairs": 90,
+      "score": 0.7379431260641942,
+      "lfs": 0.8304980569461403,
+      "or": 0.6836044800458038,
+      "lq": 0.7150911987218359,
+      "fmt": {
+        "score": "0.738",
+        "lfs": "0.830",
+        "or": "0.684",
+        "lq": "0.715"
+      }
+    },
+    {
+      "team": "Prompting baseline",
+      "method": "\"Respond in X.\" instruction",
+      "reference": true,
+      "track": "t2",
+      "target": null,
+      "model": "Llama-3.1-8B-Instruct",
+      "submission": "1",
+      "n_pairs": 90,
+      "score": 0.6920780601413812,
+      "lfs": 0.6249838226123167,
+      "or": 0.7427631926750511,
+      "lq": 0.7202506217464817,
+      "fmt": {
+        "score": "0.692",
+        "lfs": "0.625",
+        "or": "0.743",
+        "lq": "0.720"
+      }
+    },
+    {
+      "team": "Demo Team A",
+      "method": "DiffMean + per-layer schedule",
+      "reference": false,
+      "track": "t2",
+      "target": null,
+      "model": "tiny-aya-global",
+      "submission": "2",
+      "n_pairs": 90,
+      "score": 0.8573931062713136,
+      "lfs": 0.7460968936324067,
+      "or": 0.9812175523938818,
+      "lq": 0.8775563385170922,
+      "fmt": {
+        "score": "0.857",
+        "lfs": "0.746",
+        "or": "0.981",
+        "lq": "0.878"
+      }
+    },
+    {
+      "team": "Demo Team B",
+      "method": "Language neurons",
+      "reference": false,
+      "track": "t2",
+      "target": null,
+      "model": "tiny-aya-global",
+      "submission": "1",
+      "n_pairs": 90,
+      "score": 0.7893821711997949,
+      "lfs": 0.7638546099115437,
+      "or": 0.8055098318707775,
+      "lq": 0.8001017077435355,
+      "fmt": {
+        "score": "0.789",
+        "lfs": "0.764",
+        "or": "0.806",
+        "lq": "0.800"
+      }
+    },
+    {
+      "team": "Prompting baseline",
+      "method": "\"Respond in X.\" instruction",
+      "reference": true,
+      "track": "t2",
+      "target": null,
+      "model": "tiny-aya-global",
+      "submission": "1",
+      "n_pairs": 90,
+      "score": 0.6054443755008543,
+      "lfs": 0.9416994542296269,
+      "or": 0.5149890916864412,
+      "lq": 0.5124684718867958,
+      "fmt": {
+        "score": "0.605",
+        "lfs": "0.942",
+        "or": "0.515",
+        "lq": "0.512"
+      }
+    },
+    {
+      "team": "Demo Team A",
+      "method": "DiffMean + per-layer schedule",
+      "reference": false,
+      "track": "t3",
+      "target": "de",
+      "model": "Llama-3.1-8B-Instruct",
+      "submission": "1",
+      "n_pairs": 90,
+      "score": 0.7913569761867996,
+      "lfs": 0.5910940702884117,
+      "or": 0.9863462719662719,
+      "lq": 0.921373799109692,
+      "fmt": {
+        "score": "0.791",
+        "lfs": "0.591",
+        "or": "0.986",
+        "lq": "0.921"
+      }
+    },
+    {
+      "team": "Demo Team B",
+      "method": "Language neurons",
+      "reference": false,
+      "track": "t3",
+      "target": "de",
+      "model": "Llama-3.1-8B-Instruct",
+      "submission": "1",
+      "n_pairs": 90,
+      "score": 0.6839699886730021,
+      "lfs": 0.7087844330471935,
+      "or": 0.5275004157851628,
+      "lq": 0.9263049760365535,
+      "fmt": {
+        "score": "0.684",
+        "lfs": "0.709",
+        "or": "0.528",
+        "lq": "0.926"
+      }
+    },
+    {
+      "team": "Prompting baseline",
+      "method": "\"Respond in X.\" instruction",
+      "reference": true,
+      "track": "t3",
+      "target": "de",
+      "model": "Llama-3.1-8B-Instruct",
+      "submission": "1",
+      "n_pairs": 90,
+      "score": 0.6741875954963925,
+      "lfs": 0.513890263495783,
+      "or": 0.9095249009207361,
+      "lq": 0.7120558632734761,
+      "fmt": {
+        "score": "0.674",
+        "lfs": "0.514",
+        "or": "0.910",
+        "lq": "0.712"
+      }
+    },
+    {
+      "team": "Demo Team A",
+      "method": "DiffMean + per-layer schedule",
+      "reference": false,
+      "track": "t3",
+      "target": "de",
+      "model": "tiny-aya-global",
+      "submission": "2",
+      "n_pairs": 90,
+      "score": 0.8238103983465336,
+      "lfs": 0.751748114961942,
+      "or": 0.9667090202514521,
+      "lq": 0.7831194558225896,
+      "fmt": {
+        "score": "0.824",
+        "lfs": "0.752",
+        "or": "0.967",
+        "lq": "0.783"
+      }
+    },
+    {
+      "team": "Demo Team B",
+      "method": "Language neurons",
+      "reference": false,
+      "track": "t3",
+      "target": "de",
+      "model": "tiny-aya-global",
+      "submission": "1",
+      "n_pairs": 90,
+      "score": 0.7388390540839538,
+      "lfs": 0.5868335168799055,
+      "or": 0.7863858266814363,
+      "lq": 0.9218943418181291,
+      "fmt": {
+        "score": "0.739",
+        "lfs": "0.587",
+        "or": "0.786",
+        "lq": "0.922"
+      }
+    },
+    {
+      "team": "Prompting baseline",
+      "method": "\"Respond in X.\" instruction",
+      "reference": true,
+      "track": "t3",
+      "target": "de",
+      "model": "tiny-aya-global",
+      "submission": "1",
+      "n_pairs": 90,
+      "score": 0.5988969195094567,
+      "lfs": 0.6061337045940005,
+      "or": 0.7068371220355315,
+      "lq": 0.5142299859116853,
+      "fmt": {
+        "score": "0.599",
+        "lfs": "0.606",
+        "or": "0.707",
+        "lq": "0.514"
+      }
+    },
+    {
+      "team": "Demo Team A",
+      "method": "DiffMean + per-layer schedule",
+      "reference": false,
+      "track": "t3",
+      "target": "ja",
+      "model": "Llama-3.1-8B-Instruct",
+      "submission": "1",
+      "n_pairs": 90,
+      "score": 0.8287207090310028,
+      "lfs": 0.9104132080746608,
+      "or": 0.7726626180996924,
+      "lq": 0.8147242378368984,
+      "fmt": {
+        "score": "0.829",
+        "lfs": "0.910",
+        "or": "0.773",
+        "lq": "0.815"
+      }
+    },
+    {
+      "team": "Demo Team B",
+      "method": "Language neurons",
+      "reference": false,
+      "track": "t3",
+      "target": "ja",
+      "model": "Llama-3.1-8B-Instruct",
+      "submission": "1",
+      "n_pairs": 90,
+      "score": 0.8039271427180055,
+      "lfs": 0.896478551427515,
+      "or": 0.754152358926271,
+      "lq": 0.7750653537414057,
+      "fmt": {
+        "score": "0.804",
+        "lfs": "0.896",
+        "or": "0.754",
+        "lq": "0.775"
+      }
+    },
+    {
+      "team": "Prompting baseline",
+      "method": "\"Respond in X.\" instruction",
+      "reference": true,
+      "track": "t3",
+      "target": "ja",
+      "model": "Llama-3.1-8B-Instruct",
+      "submission": "1",
+      "n_pairs": 90,
+      "score": 0.7176726912260127,
+      "lfs": 0.8192805566341539,
+      "or": 0.8864744420564015,
+      "lq": 0.5459911975193751,
+      "fmt": {
+        "score": "0.718",
+        "lfs": "0.819",
+        "or": "0.886",
+        "lq": "0.546"
+      }
+    },
+    {
+      "team": "Demo Team A",
+      "method": "DiffMean + per-layer schedule",
+      "reference": false,
+      "track": "t3",
+      "target": "ja",
+      "model": "tiny-aya-global",
+      "submission": "1",
+      "n_pairs": 90,
+      "score": 0.8733655887158243,
+      "lfs": 0.7879144970103441,
+      "or": 0.9324147104076103,
+      "lq": 0.9146367350298732,
+      "fmt": {
+        "score": "0.873",
+        "lfs": "0.788",
+        "or": "0.932",
+        "lq": "0.915"
+      }
+    },
+    {
+      "team": "Prompting baseline",
+      "method": "\"Respond in X.\" instruction",
+      "reference": true,
+      "track": "t3",
+      "target": "ja",
+      "model": "tiny-aya-global",
+      "submission": "1",
+      "n_pairs": 90,
+      "score": 0.7886004913030137,
+      "lfs": 0.7652921116688134,
+      "or": 0.9601830897614702,
+      "lq": 0.6867900764672241,
+      "fmt": {
+        "score": "0.789",
+        "lfs": "0.765",
+        "or": "0.960",
+        "lq": "0.687"
+      }
+    },
+    {
+      "team": "Demo Team B",
+      "method": "Language neurons",
+      "reference": false,
+      "track": "t3",
+      "target": "ja",
+      "model": "tiny-aya-global",
+      "submission": "2",
+      "n_pairs": 90,
+      "score": 0.65858361986781,
+      "lfs": 0.6894129813331202,
+      "or": 0.7062501528124472,
+      "lq": 0.5921392593281434,
+      "fmt": {
+        "score": "0.659",
+        "lfs": "0.689",
+        "or": "0.706",
+        "lq": "0.592"
+      }
+    }
+  ]
+}

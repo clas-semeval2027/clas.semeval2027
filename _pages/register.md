@@ -2,7 +2,7 @@
 layout: page
 title: registration
 permalink: /register/
-nav_order: 4
+nav_order: 2
 nav: true
 ---
 
