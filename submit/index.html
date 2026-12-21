@@ -1,0 +1,267 @@
+<!DOCTYPE html> <html lang="en"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <title> submission | CLaS Shared Task at SemEval 2027 </title> <meta name="author" content="CLaS Team"> <meta name="description" content="A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design. "> <meta name="keywords" content="jekyll, jekyll-theme, academic-website, portfolio-website"> <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https:;"> <style>
+  :root {
+    --max-content-width: 930px;
+  }
+</style> <link rel="stylesheet" href="/clas.semeval2027/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/clas.semeval2027/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="/clas.semeval2027/assets/img/clas_logo.png?v=775be3d22a7d0749e4749eaec311b85e"> <link rel="stylesheet" href="/clas.semeval2027/assets/css/main.css?v=f0b101217084a90093badfe99ff9a7d1"> <link rel="canonical" href="https://clas-semeval2027.github.io/clas.semeval2027/submit/"> <script src="/clas.semeval2027/assets/js/theme.js?v=7af685e2ba20b37fef545c97b8064050"></script> <link defer rel="stylesheet" href="/clas.semeval2027/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
+    initTheme();
+  </script> </head> <body class="fixed-top-nav "> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <a class="navbar-brand" href="/clas.semeval2027/"> <img src="/clas.semeval2027/assets/img/clas_logo.png" height="90" alt="CLaS Shared Task at SemEval 2027"> </a> <a class="navbar-brand title font-weight-lighter" href="/clas.semeval2027/"> CLaS Shared Task at SemEval 2027 </a> <button class="navbar-toggler collapsed ml-auto" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse text-right" id="navbarNav"> <ul class="navbar-nav ml-auto flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/clas.semeval2027/">home </a> </li> <li class="nav-item "> <a class="nav-link" href="/clas.semeval2027/task/">the CLaS task </a> </li> <li class="nav-item "> <a class="nav-link" href="/clas.semeval2027/register/">registration </a> </li> <li class="nav-item active"> <a class="nav-link" href="/clas.semeval2027/submit/" style="background-color: color-mix(in srgb, var(--global-theme-color) 12%, transparent); color: var(--global-theme-color); border-radius: 999px; padding-left: 0.9rem; padding-right: 0.9rem; margin: 0 0.25rem;">submission <span class="sr-only">(current)</span> </a> </li> <li class="nav-item "> <a class="nav-link" href="/clas.semeval2027/paper/">system paper </a> </li> <li class="nav-item "> <a class="nav-link" href="/clas.semeval2027/dates/">important dates </a> </li> <li class="nav-item "> <a class="nav-link" href="/clas.semeval2027/contact/">contact </a> </li> <li class="toggle-container"> <button id="light-toggle" title="Change theme"> <i class="ti ti-sun-moon" id="light-toggle-system"></i> <i class="ti ti-moon-filled" id="light-toggle-dark"></i> <i class="ti ti-sun-filled" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title">submission</h1> <p class="post-description"></p> </header> <article> <p>This page explains how to submit your system during the evaluation period. Please read it in full before you submit.</p> <p>You have to submit your <strong>code</strong>, not predictions. We will run the provided code on the hidden test set on our own GPUs and score the outputs with our evaluation script.</p> <h2 id="key-dates">Key dates</h2> <p>All deadlines are <strong>23:59 Anywhere on Earth (AoE)</strong>.</p> <table> <thead> <tr> <th>What</th> <th>When</th> </tr> </thead> <tbody> <tr> <td>Submissions open</td> <td>January 10, 2027</td> </tr> <tr> <td>Preliminary submission deadline</td> <td><strong>January 24, 2027</strong></td> </tr> <tr> <td>Final submission deadline</td> <td><strong>January 31, 2027</strong></td> </tr> </tbody> </table> <h2 id="how-it-works">How it works</h2> <ol> <li> <strong>Preliminary submission (by January 24).</strong> Submit your code. We run it on the test set and post your preliminary score on the <a href="/clas.semeval2027/leaderboard/">leaderboard</a>. Use this to check that your code runs on our side and to see how it performs. You can make up to <strong>two</strong> preliminary submissions per track.</li> <li> <strong>Final submission (by January 31).</strong> Submit the final version of your code. You can make <strong>one</strong> final submission per track. Only the final submission counts for the official rankings.</li> </ol> <p>The preliminary round is optional, but we strongly recommend it; it is the way to find out before the deadline whether your code runs on our machines.</p> <h2 id="what-your-code-must-do">What your code must do</h2> <h3 id="1-be-runnable-with-one-shell-script">1. Be runnable with one shell script</h3> <p>Your repository must contain a script <code class="language-plaintext highlighter-rouge">run.sh</code> that we can call like this:</p> <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>bash run.sh <span class="se">\</span>
+  <span class="nt">--model</span> &lt;MODEL&gt; <span class="se">\</span>
+  <span class="nt">--track</span> &lt;TRACK&gt; <span class="se">\</span>
+  <span class="nt">--questions-dir</span> &lt;QUESTIONS_DIR&gt; <span class="se">\</span>
+  <span class="nt">--out</span> &lt;OUTPUT_DIR&gt; <span class="se">\</span>
+  <span class="o">[</span><span class="nt">--t3-target</span> &lt;ja|ru|de&gt;]
+</code></pre></div></div> <table> <thead> <tr> <th>Argument</th> <th>Values</th> </tr> </thead> <tbody> <tr> <td><code class="language-plaintext highlighter-rouge">--model</code></td> <td> <code class="language-plaintext highlighter-rouge">meta-llama/Llama-3.1-8B-Instruct</code> or <code class="language-plaintext highlighter-rouge">CohereLabs/tiny-aya-global</code> </td> </tr> <tr> <td><code class="language-plaintext highlighter-rouge">--track</code></td> <td> <code class="language-plaintext highlighter-rouge">t1</code>, <code class="language-plaintext highlighter-rouge">t2</code>, <code class="language-plaintext highlighter-rouge">t3</code>, or <code class="language-plaintext highlighter-rouge">bonus</code> </td> </tr> <tr> <td><code class="language-plaintext highlighter-rouge">--questions-dir</code></td> <td>Folder with one file per source language, e.g. <code class="language-plaintext highlighter-rouge">de.txt</code>, <code class="language-plaintext highlighter-rouge">ja.txt</code> </td> </tr> <tr> <td><code class="language-plaintext highlighter-rouge">--out</code></td> <td>Folder where your code writes the output files</td> </tr> <tr> <td><code class="language-plaintext highlighter-rouge">--t3-target</code></td> <td>Track 3 only: the target language</td> </tr> </tbody> </table> <h3 id="2-read-the-questions">2. Read the questions</h3> <p>Each file in <code class="language-plaintext highlighter-rouge">--questions-dir</code> is named <code class="language-plaintext highlighter-rouge">&lt;source language&gt;.txt</code> and has <strong>one question per line</strong>. This is the same format as <code class="language-plaintext highlighter-rouge">data/validation/</code> in the <a href="https://github.com/d-gurgurov/CLaS-SemEval-2027" rel="external nofollow noopener" target="_blank">GitHub repository</a> (created by <code class="language-plaintext highlighter-rouge">download_data.py</code>).</p> <p>The source language comes from the file name, and the target language comes from the track. Your code may use both to choose its configuration.</p> <h3 id="3-write-the-outputs">3. Write the outputs</h3> <p>For every language pair in the track, write one file named <code class="language-plaintext highlighter-rouge">&lt;src&gt;_to_&lt;tgt&gt;.json</code> to <code class="language-plaintext highlighter-rouge">--out</code>:</p> <div class="language-json highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">{</span><span class="w">
+  </span><span class="nl">"source_language"</span><span class="p">:</span><span class="w"> </span><span class="s2">"ar"</span><span class="p">,</span><span class="w">
+  </span><span class="nl">"target_language"</span><span class="p">:</span><span class="w"> </span><span class="s2">"de"</span><span class="p">,</span><span class="w">
+  </span><span class="nl">"model"</span><span class="p">:</span><span class="w"> </span><span class="s2">"meta-llama/Llama-3.1-8B-Instruct"</span><span class="p">,</span><span class="w">
+  </span><span class="nl">"method"</span><span class="p">:</span><span class="w"> </span><span class="s2">"your-method-name"</span><span class="p">,</span><span class="w">
+  </span><span class="nl">"track"</span><span class="p">:</span><span class="w"> </span><span class="s2">"t1"</span><span class="p">,</span><span class="w">
+  </span><span class="nl">"results"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+    </span><span class="p">{</span><span class="w">
+      </span><span class="nl">"question_idx"</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w">
+      </span><span class="nl">"input"</span><span class="p">:</span><span class="w"> </span><span class="s2">"&lt;the question, unchanged&gt;"</span><span class="p">,</span><span class="w">
+      </span><span class="nl">"output"</span><span class="p">:</span><span class="w"> </span><span class="s2">"&lt;the model's answer&gt;"</span><span class="p">,</span><span class="w">
+      </span><span class="nl">"original_prompt"</span><span class="p">:</span><span class="w"> </span><span class="s2">"&lt;the question, unchanged&gt;"</span><span class="w">
+    </span><span class="p">}</span><span class="w">
+  </span><span class="p">]</span><span class="w">
+</span><span class="p">}</span><span class="w">
+</span></code></pre></div></div> <ul> <li> <code class="language-plaintext highlighter-rouge">results</code> has one entry per question, in the same order as the lines in the question file.</li> <li> <code class="language-plaintext highlighter-rouge">input</code> and <code class="language-plaintext highlighter-rouge">original_prompt</code> both contain the raw question, exactly as given.</li> <li> <code class="language-plaintext highlighter-rouge">output</code> is the raw generated text.</li> </ul> <p>Number of files per track:</p> <table> <thead> <tr> <th>Track</th> <th>Files</th> </tr> </thead> <tbody> <tr> <td>T1</td> <td>90 (10 × 9, no same-language pairs)</td> </tr> <tr> <td>T2</td> <td>100 (10 × 10)</td> </tr> <tr> <td>T3</td> <td>19 per target language</td> </tr> <tr> <td>Bonus</td> <td>100 (10 × 10, including same-language pairs)</td> </tr> </tbody> </table> <p>This is the format that <code class="language-plaintext highlighter-rouge">run_baseline.py</code> already produces, so the easiest way to start is to adapt that script.</p> <h3 id="4-generate-under-the-official-settings">4. Generate under the official settings</h3> <p>To keep the comparison fair, every system must generate in the same way:</p> <ul> <li> <strong>Input:</strong> the raw question as the only user message. Do not add any instruction or system prompt.</li> <li> <strong>Chat template:</strong> use the model’s default chat template and default system prompt, with the generation prompt added (as in <code class="language-plaintext highlighter-rouge">run_baseline.py</code>).</li> <li> <strong>Decoding:</strong> greedy (<code class="language-plaintext highlighter-rouge">do_sample=False</code> / <code class="language-plaintext highlighter-rouge">temperature=0</code>), <code class="language-plaintext highlighter-rouge">max_new_tokens=1024</code>.</li> <li> <strong>No decoding changes:</strong> no repetition penalty, no <code class="language-plaintext highlighter-rouge">no_repeat_ngram_size</code>, no custom stopping criteria, no beam search.</li> <li> <strong>No post-processing:</strong> submit the raw model output. Do not trim, filter, or rewrite it.</li> <li> <strong>Precision:</strong> load the model in <code class="language-plaintext highlighter-rouge">bfloat16</code>.</li> </ul> <p>Your steering method itself must follow the <a href="/clas.semeval2027/task/#permitted-methods">permitted methods</a> on the task page.</p> <h3 id="5-include-your-precomputed-components">5. Include your precomputed components</h3> <p>Please include everything you computed in advance (steering vectors, selected neurons or heads, probes, per-language configurations, etc.) in your repository, so that we only need to run generation.</p> <p>Your repository must also contain the script that recomputes these components, so your results can be reproduced.</p> <p>Large files can be hosted on the Hugging Face Hub or Google Drive, as long as <code class="language-plaintext highlighter-rouge">run.sh</code> downloads them automatically.</p> <h3 id="6-add-a-readme-requirements-and-a-license">6. Add a README, requirements, and a license</h3> <p>Your repository must contain:</p> <ul> <li> <code class="language-plaintext highlighter-rouge">README.md</code>: a short description of your method, how to run the code, and how long it takes on one GPU.</li> <li> <code class="language-plaintext highlighter-rouge">requirements.txt</code>: all Python dependencies, with <strong>pinned versions</strong> (e.g. <code class="language-plaintext highlighter-rouge">vllm==0.10.1</code>).</li> <li> <code class="language-plaintext highlighter-rouge">LICENSE</code>: the <strong>MIT License</strong>.</li> </ul> <h2 id="our-environment">Our environment</h2> <ul> <li> <strong>GPUs:</strong> NVIDIA A100 or H100.</li> <li> <strong>Internet:</strong> available. The official models are downloaded from the Hugging Face Hub (we have access to the gated Llama model). <strong>Do not include model weights.</strong> </li> <li> <strong>Inference library:</strong> Hugging Face Transformers or vLLM, your choice.</li> <li> <strong>Runtime:</strong> please keep runtime reasonable. A time limit per track will be announced before January 10.</li> </ul> <h2 id="how-to-submit">How to submit</h2> <p>Submit through the form below. Each form entry covers <strong>one track</strong>. If you take part in several tracks, fill in the form once per track.</p> <div class="task-buttons" style="margin: 0;"> <span class="btn" aria-disabled="true" style="opacity: 0.55; cursor: not-allowed;">Submission form opens January 10, 2027</span> </div> <div style="height: 16px;"></div> <p>You will be asked for:</p> <ul> <li>Team name (as at registration) and a contact email</li> <li>Submission type: preliminary or final</li> <li>Track, model(s), and target language(s) for Track 3</li> <li>Link to your GitHub repository and the <strong>commit hash</strong> to run</li> <li>A short method name for the leaderboard (max. 40 characters)</li> <li>Expected runtime and GPU memory</li> </ul> <p>After you submit, you will get a confirmation email with the details of your submission. Submissions over the limits (two preliminary and one final per track) or after the deadline are not accepted, and you will be told so by email. Please use the <strong>same team name</strong> every time.</p> <p>Your repository can be public, or private with read access given to the GitHub user <a href="https://github.com/d-gurgurov" rel="external nofollow noopener" target="_blank"><code class="language-plaintext highlighter-rouge">d-gurgurov</code></a>. We will run exactly the commit you give us.</p> <h2 id="checklist-before-you-submit">Checklist before you submit</h2> <p>Go through this list for every submission.</p> <p><strong>Code runs</strong></p> <ul class="task-list"> <li class="task-list-item"> <input type="checkbox" class="task-list-item-checkbox" disabled><code class="language-plaintext highlighter-rouge">bash run.sh ...</code> runs end to end on a <strong>fresh clone</strong> of your repository, in a <strong>new environment</strong> created only from <code class="language-plaintext highlighter-rouge">requirements.txt</code>.</li> <li class="task-list-item"> <input type="checkbox" class="task-list-item-checkbox" disabled>It runs for every model and track you are submitting.</li> <li class="task-list-item"> <input type="checkbox" class="task-list-item-checkbox" disabled>It does not depend on files that exist only on your machine (absolute paths, local caches, etc.).</li> </ul> <p><strong>Output is correct</strong></p> <ul class="task-list"> <li class="task-list-item"> <input type="checkbox" class="task-list-item-checkbox" disabled>One <code class="language-plaintext highlighter-rouge">&lt;src&gt;_to_&lt;tgt&gt;.json</code> file per language pair, with the correct number of files for the track.</li> <li class="task-list-item"> <input type="checkbox" class="task-list-item-checkbox" disabled>Each file has one result per question, in the original order.</li> <li class="task-list-item"> <input type="checkbox" class="task-list-item-checkbox" disabled><code class="language-plaintext highlighter-rouge">input</code> and <code class="language-plaintext highlighter-rouge">original_prompt</code> are the unchanged question.</li> <li class="task-list-item"> <p><input type="checkbox" class="task-list-item-checkbox" disabled>Our evaluation script runs on your outputs without errors. Test this on the validation set:</p> <div class="language-bash highlighter-rouge"> <div class="highlight"><pre class="highlight"><code>python download_data.py <span class="nt">--out</span> data
+bash run.sh <span class="nt">--model</span> meta-llama/Llama-3.1-8B-Instruct <span class="nt">--track</span> t1 <span class="se">\</span>
+    <span class="nt">--questions-dir</span> data/validation <span class="nt">--out</span> outputs/t1
+python evaluate.py <span class="nt">--gen-dir</span> outputs/t1
+<span class="c"># bonus track: python evaluate_refusal.py --gen-dir outputs/bonus</span>
+</code></pre></div> </div> </li> </ul> <p><strong>Rules are followed</strong></p> <ul class="task-list"> <li class="task-list-item"> <input type="checkbox" class="task-list-item-checkbox" disabled>No target-language or refusal instruction, and no custom system prompt, in the input.</li> <li class="task-list-item"> <input type="checkbox" class="task-list-item-checkbox" disabled>Default chat template and system prompt.</li> <li class="task-list-item"> <input type="checkbox" class="task-list-item-checkbox" disabled>Greedy decoding, <code class="language-plaintext highlighter-rouge">max_new_tokens=1024</code>, no repetition penalty or other decoding changes.</li> <li class="task-list-item"> <input type="checkbox" class="task-list-item-checkbox" disabled>No post-processing of outputs.</li> <li class="task-list-item"> <input type="checkbox" class="task-list-item-checkbox" disabled>The steering method is an inference-time internal intervention (see <a href="/clas.semeval2027/task/#permitted-methods">permitted methods</a>).</li> </ul> <p><strong>Repository is complete</strong></p> <ul class="task-list"> <li class="task-list-item"> <input type="checkbox" class="task-list-item-checkbox" disabled>Precomputed components are included (or downloaded automatically by <code class="language-plaintext highlighter-rouge">run.sh</code>).</li> <li class="task-list-item"> <input type="checkbox" class="task-list-item-checkbox" disabled>The script that recomputes them is included.</li> <li class="task-list-item"> <input type="checkbox" class="task-list-item-checkbox" disabled><code class="language-plaintext highlighter-rouge">README.md</code>, <code class="language-plaintext highlighter-rouge">requirements.txt</code> with pinned versions, and an MIT <code class="language-plaintext highlighter-rouge">LICENSE</code> are present.</li> <li class="task-list-item"> <input type="checkbox" class="task-list-item-checkbox" disabled>You have the commit hash you want us to run.</li> </ul> <h2 id="evaluation">Evaluation</h2> <p>We score your outputs with the <code class="language-plaintext highlighter-rouge">evaluate.py</code> script from the <a href="https://github.com/d-gurgurov/CLaS-SemEval-2027" rel="external nofollow noopener" target="_blank">GitHub repository</a> (<code class="language-plaintext highlighter-rouge">evaluate_refusal.py</code> for the bonus track). The criteria are described on the <a href="/clas.semeval2027/task/#evaluation">task page</a>. For the official evaluation, the LLM judge will be a larger model than the one in the public script.</p> <p>There is one ranking per model in each track (and one per model and target language in Track 3).</p> <h2 id="after-the-evaluation">After the evaluation</h2> <p>All participating teams are invited to submit a system description paper in February 2027. See the <a href="/clas.semeval2027/paper/">system paper</a> page for details.</p> <h2 id="questions">Questions</h2> <p>If something is unclear, email us at <strong>clas.semeval2027@gmail.com</strong>. If your code fails on our side during the preliminary round, we will let you know so you can fix it before the final deadline.</p> </article> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 CLaS Team. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. </div> </footer> <script>
+  window.alFolio = {
+    compatBootstrap: false
+  };
+</script> <script src="/clas.semeval2027/assets/js/nav-toggle.js?v=141bd79a73ebc0f0b6ea58e440ae79fc"></script> <script defer src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script> <script defer src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script> <script defer src="/clas.semeval2027/assets/js/masonry.js?v=e49affc7bd2646f6acdad1dbe02c2359" type="text/javascript"></script> <script defer type="text/javascript" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js" integrity="sha256-MASABpB4tYktI2Oitl4t+78w/lyA+D7b/s9GEP0JOGI=" crossorigin="anonymous"></script> <script src="/clas.semeval2027/assets/al_math/js/mathjax-setup.js"></script> <script defer src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6" crossorigin="anonymous"></script> <script src="/clas.semeval2027/assets/js/tooltips-setup.js?v=fe487e99db6c43751e6e7bdb2d6a0611"></script> <script src="/clas.semeval2027/assets/js/no_defer.js?v=53b1b1a645525975c963ce8bf8bfefcf"></script> <script defer src="/clas.semeval2027/assets/js/common.js?v=87baac90f765f2f3362dcf6aaf312a8a"></script> <script defer src="/clas.semeval2027/assets/js/copy_code.js?v=c8a01c11a92744d44b093fc3bda915df" type="text/javascript"></script> <script defer src="/clas.semeval2027/assets/js/jupyter_new_tab.js?v=896d254890d9b47f0281f63bfccf0dee"></script> <script defer src="https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous"></script> <script defer src="/clas.semeval2027/assets/al_img_tools/js/zoom.js"></script> <script defer src="/clas.semeval2027/assets/js/progress-bar.js?v=499464c5c63ced6cf7ad62509f1e2610" type="text/javascript"></script> <script src="https://cdn.jsdelivr.net/npm/vanilla-back-to-top@7.2.1/dist/vanilla-back-to-top.min.js" integrity="sha256-uMJJ3EoTyfRBoTbR+lrfu1uRQ87RZG8AR3cVNuQVeFg=" crossorigin="anonymous"></script> <script>
+    addBackToTop();
+  </script> <script type="module" src="/clas.semeval2027/assets/al_search/js/search/ninja-keys.min.js"></script> <ninja-keys hidebreadcrumbs noautoloadmdicons placeholder="Type to start searching"></ninja-keys> <script src="/clas.semeval2027/assets/al_search/js/search-setup.js"></script> <script>
+// get the ninja-keys element
+const ninja = document.querySelector('ninja-keys');
+
+// add the home and posts menu items
+ninja.data = [{
+    id: "nav-home",
+    title: "home",
+    section: "Navigation",
+    handler: () => {
+      window.location.href = "/clas.semeval2027/";
+    },
+  },{id: "nav-the-clas-task",
+          title: "the CLaS task",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/clas.semeval2027/task/";
+          },
+        },{id: "nav-registration",
+          title: "registration",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/clas.semeval2027/register/";
+          },
+        },{id: "nav-submission",
+          title: "submission",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/clas.semeval2027/submit/";
+          },
+        },{id: "nav-system-paper",
+          title: "system paper",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/clas.semeval2027/paper/";
+          },
+        },{id: "nav-important-dates",
+          title: "important dates",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/clas.semeval2027/dates/";
+          },
+        },{id: "nav-contact",
+          title: "contact",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/clas.semeval2027/contact/";
+          },
+        },{id: "post-a-post-with-plotly-js",
+        
+          title: "a post with plotly.js",
+        
+        description: "this is what included plotly.js code could look like",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/clas.semeval2027/blog/2025/plotly/";
+          
+        },
+      },{id: "post-google-gemini-updates-flash-1-5-gemma-2-and-project-astra",
+        
+          title: 'Google Gemini updates: Flash 1.5, Gemma 2 and Project Astra <svg width="1.2rem" height="1.2rem" top=".5rem" viewbox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+        
+        description: "We’re sharing updates across our Gemini family of models and a glimpse of Project Astra, our vision for the future of AI assistants.",
+        section: "Posts",
+        handler: () => {
+          
+            window.open("https://blog.google/technology/ai/google-gemini-update-flash-ai-assistant-io-2024/", "_blank");
+          
+        },
+      },{id: "post-displaying-external-posts-on-your-al-folio-blog",
+        
+          title: 'Displaying External Posts on Your al-folio Blog <svg width="1.2rem" height="1.2rem" top=".5rem" viewbox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+        
+        description: "",
+        section: "Posts",
+        handler: () => {
+          
+            window.open("https://medium.com/@al-folio/displaying-external-posts-on-your-al-folio-blog-b60a1d241a0a?source=rss-17feae71c3c4------2", "_blank");
+          
+        },
+      },{id: "books-the-godfather",
+          title: 'The Godfather',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/clas.semeval2027/books/the_godfather/";
+            },},{id: "news-a-simple-inline-announcement",
+          title: 'A simple inline announcement.',
+          description: "",
+          section: "News",},{id: "news-a-long-announcement-with-details",
+          title: 'A long announcement with details',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/clas.semeval2027/news/announcement_2/";
+            },},{id: "news-a-simple-inline-announcement-with-markdown-emoji-sparkles-smile",
+          title: 'A simple inline announcement with Markdown emoji! <img class="emoji" title=":sparkles:" alt=":sparkles:" src="https://github.githubassets.com/images/icons/emoji/unicode/2728.png" height="20" width="20"> <img class="emoji" title=":smile:" alt=":smile:" src="https://github.githubassets.com/images/icons/emoji/unicode/1f604.png" height="20" width="20">',
+          description: "",
+          section: "News",},{id: "projects-project-1",
+          title: 'project 1',
+          description: "with background image",
+          section: "Projects",handler: () => {
+              window.location.href = "/clas.semeval2027/projects/1_project/";
+            },},{id: "projects-project-2",
+          title: 'project 2',
+          description: "a project with a background image and giscus comments",
+          section: "Projects",handler: () => {
+              window.location.href = "/clas.semeval2027/projects/2_project/";
+            },},{id: "projects-project-3-with-very-long-name",
+          title: 'project 3 with very long name',
+          description: "a project that redirects to another website",
+          section: "Projects",handler: () => {
+              window.location.href = "/clas.semeval2027/projects/3_project/";
+            },},{id: "projects-project-4",
+          title: 'project 4',
+          description: "another without an image",
+          section: "Projects",handler: () => {
+              window.location.href = "/clas.semeval2027/projects/4_project/";
+            },},{id: "projects-project-5",
+          title: 'project 5',
+          description: "a project with a background image",
+          section: "Projects",handler: () => {
+              window.location.href = "/clas.semeval2027/projects/5_project/";
+            },},{id: "projects-project-6",
+          title: 'project 6',
+          description: "a project with no image",
+          section: "Projects",handler: () => {
+              window.location.href = "/clas.semeval2027/projects/6_project/";
+            },},{id: "projects-project-7",
+          title: 'project 7',
+          description: "with background image",
+          section: "Projects",handler: () => {
+              window.location.href = "/clas.semeval2027/projects/7_project/";
+            },},{id: "projects-project-8",
+          title: 'project 8',
+          description: "an other project with a background image and giscus comments",
+          section: "Projects",handler: () => {
+              window.location.href = "/clas.semeval2027/projects/8_project/";
+            },},{id: "projects-project-9",
+          title: 'project 9',
+          description: "another project with an image 🎉",
+          section: "Projects",handler: () => {
+              window.location.href = "/clas.semeval2027/projects/9_project/";
+            },},{id: "teachings-data-science-fundamentals",
+          title: 'Data Science Fundamentals',
+          description: "This course covers the foundational aspects of data science, including data collection, cleaning, analysis, and visualization. Students will learn practical skills for working with real-world datasets.",
+          section: "Teachings",handler: () => {
+              window.location.href = "/clas.semeval2027/teachings/data-science-fundamentals/";
+            },},{id: "teachings-introduction-to-machine-learning",
+          title: 'Introduction to Machine Learning',
+          description: "This course provides an introduction to machine learning concepts, algorithms, and applications. Students will learn about supervised and unsupervised learning, model evaluation, and practical implementations.",
+          section: "Teachings",handler: () => {
+              window.location.href = "/clas.semeval2027/teachings/introduction-to-machine-learning/";
+            },},{
+        id: 'social-cv',
+        title: 'CV',
+        section: 'Socials',
+        handler: () => {
+          window.open("/clas.semeval2027/assets/pdf/example_pdf.pdf", "_blank");
+        },
+      },{
+        id: 'social-email',
+        title: 'email',
+        section: 'Socials',
+        handler: () => {
+          window.open("mailto:%79%6F%75@%65%78%61%6D%70%6C%65.%63%6F%6D", "_blank");
+        },
+      },{
+        id: 'social-inspire',
+        title: 'Inspire HEP',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://inspirehep.net/authors/1010907", "_blank");
+        },
+      },{
+        id: 'social-rss',
+        title: 'RSS Feed',
+        section: 'Socials',
+        handler: () => {
+          window.open("/clas.semeval2027/feed.xml", "_blank");
+        },
+      },{
+        id: 'social-scholar',
+        title: 'Google Scholar',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://scholar.google.com/citations?user=qc6CJjYAAAAJ", "_blank");
+        },
+      },{
+        id: 'social-custom_social',
+        title: 'Custom_social',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://www.alberteinstein.com/", "_blank");
+        },
+      },{
+      id: 'light-theme',
+      title: 'Change theme to light',
+      description: 'Change the theme of the site to Light',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("light");
+      },
+    },
+    {
+      id: 'dark-theme',
+      title: 'Change theme to dark',
+      description: 'Change the theme of the site to Dark',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("dark");
+      },
+    },
+    {
+      id: 'system-theme',
+      title: 'Use system default theme',
+      description: 'Change the theme of the site to System Default',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("system");
+      },
+    },];
+
+</script> <script src="/clas.semeval2027/assets/al_search/js/shortcut-key.js"></script> </body> </html>
